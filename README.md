@@ -369,8 +369,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 For support and questions:
 
 - **Email**: support@longchaupharmacy.com
-- **Phone**: 1800 6928
-- **Website**: [longchaupharmacy.com](https://longchaupharmacy.com)
+- **Phone**: 1111 2222 3333
+- **Website**: [long-chau-pms.vercel.app](https://long-chau-pms.vercel.app)
 
 ---
 
